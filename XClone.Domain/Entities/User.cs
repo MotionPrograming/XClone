@@ -3,15 +3,13 @@ namespace XClone.Domain.Entities;
 public class User
 {
     private Guid _id;
-    private string _firstName;
-    private string _lastName;
+    private string _username;
     private string _email;
 
     public User()
     {
         _id = Guid.NewGuid();
-        _firstName = string.Empty;
-        _lastName = string.Empty;
+        _username = string.Empty;
         _email = string.Empty;
     }
 
@@ -20,16 +18,10 @@ public class User
         get { return _id; }
     }
 
-    public string FirstName
+    public string Username
     {
-        get { return _firstName; }
-        set { _firstName = value; }
-    }
-
-    public string LastName
-    {
-        get { return _lastName; }
-        set { _lastName = value; }
+        get { return _username; }
+        set { _username = value; }
     }
 
     public string Email
